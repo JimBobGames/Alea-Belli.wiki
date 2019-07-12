@@ -4,7 +4,7 @@ In the 19th century infantry weapons progressed from smoothbore flintlock musket
 
 The basic unit in the game is the Regiment, we'll make the assumption that all soldiers are equipped with the same weapon.
 
-## Rate of fire
+### Rate of fire
 
 Let's take the [Brown Bess](https://en.wikipedia.org/wiki/Brown_Bess) smoothbore musket as our starting point.
 
@@ -27,7 +27,7 @@ Should this also vary by nation ? Should the Napoleonic era British regiment hav
 
 ### Trials
 
-(I forgot to take a note of the site I used which described these trials)
+From  [The Accuracy Of Black Powder Muskets](http://www.willegal.net/iron_brigade/musket.pdf)  
 
 Despite the inaccuracies of the smooth bore musket, studies were made by various nations in the 18th and 19th centuries to determine the effectiveness of a body of musketeers against the enemy.
 
@@ -74,7 +74,7 @@ At the Battle of Minden (1759) Hughes estimates that the effectiveness of musket
 
 Based on the above historical incidences, war game rules should take incorporate a range attenuation factor. Range attenuation simulates the effectiveness of the smoothbore musket in battle. 
 
-The first volley bonus has already been discussed. However, the effectiveness of infantry musketry is also affected by training, discipline, morale, and local conditions (smoke, cover, etc.).
+The effectiveness of infantry musketry is also affected by training, discipline, morale, and local conditions (smoke, cover, etc.).
 
 At the Battle of the Plains of Abraham, in 1759, when British and colonial troops broke the power of France in North America, outside Quebec, this was how it was done.
 
@@ -83,3 +83,60 @@ The French defenders also had about 4,500 men, but they had more militia and Nat
 
 The French advanced towards the British lines from Quebec, and started firing from about 120 meters out. The British stood (and fell) silent in their ranks until the French had approached to 40 meters. Then they fired their rolling volleys, which stopped the French advance in its tracks and then sent them hurtling backwards.
 
+## Tactics
+
+### Volley Fire
+
+The volley fire technique transformed soldiers carrying firearms into organized firing squads with each row of soldiers firing in turn and reloading in a systematic fashion.
+
+### Countermarch (Salvo fire ??)
+
+This complex battlefield maneuver consisted of lining up three files of soldiers five ranks deep to shoot and then yield their place at the front to those who had been behind them and then to load again and continue in order to maintain a steady rate of fire
+
+### Attack column
+
+In the 19th century, a new tactic was devised by the French during the French Revolutionary Wars. This was the colonne d'attaque, or attack column, consisting of one regiment up to two brigades of infantry. Instead of advancing slowly all across the battlefield in line formations, the French infantry were brought forward in such columns, preceded by masses of skirmishers to cover and mask their advance. The column would then normally deploy into line right before engaging the enemy with either fire or bayonet. This allowed the French Revolutionary and Napoleonic infantry a much greater degree of mobility compared to their Ancien Régime opponents, and also allowed much closer cooperation of infantry with cavalry and artillery, which were free to move in between the infantry columns of the former rather than being trapped in between the linear formation of the latter. The 'colonne d'attaque' was henceforth adopted by all European armies during and after the Napoleonic Wars. While some British historians, such as Sir Charles Oman, have postulated that it was the standard French tactic to charge enemy lines of infantry head on with their columns, relying on the morale effect of the huge column, and hence were often beaten off by the devastating firepower of the redcoats, more current research into the subject has revealed that such occasions were far from the norm, and that the French normally tried deploying into lines before combat as well.[51]
+
+### RangeE
+
+Tests conducted by various European armies in the 18th c. make this much very clear. The Prussian M-1782 had a 60% hit rate on a target 10 ft long x 6 ft tall at 80 yards. The Charleville was slightly better; the Brown Bess somewhat worse. But these results were under ideal conditions: calm, rested, well-fed soldiers aiming at large targets of known size and range which didn’t return fire. In practice, anywhere from 10–33% of trigger-pulls ended in a misfire, usually due to damp conditions, sloppy loading or because the flints in the soldiers’ locks were dulled from constant firing, thereby producing insufficient sparks to ignite the priming charge. Throw in poor visibility due to smoke, fidgety hands, lack of sleep, dysentery, lack of sufficient calories, and other factors, and commanders reckoned that in combat their men achieved something more like a 10% hit rate overall.
+
+During the Peninsular Campaign, the British estimated that it took 450 rounds to kill a Frenchman;
+
+Laurema (1956) states that at the end of the eighteenth century 15 percent of musket shots misfired even in dry conditions
+
+Gunpowder leaves a residue after igniting inside the chamber of a musket. This residue continues to accumulate during the heat of battle. This increases the reload time and increases the chance for a misfire. Also flints are brittle and can break, requiring replacement. During a battle a battalion will tend to increase its reload time and deliver less shot as the fouling increases over time. Therefore the most effective volley will be the initial volley and the early subsequent volleys. Some wargame rules give a bonus for the first time a unit shoots. Depending on the time scale of the ruleset, this is a valid factor.
+
+The use of skirmishers during the period of the smoothbore musket to harass the enemy was not uncommon. Typically the skirmishers used the same weapon as the formed troops. Though shots at longer distances were inaccurate, an aimed shot at 50 yards could hit an intended, individual target.
+
+Range of Engagement
+
+Bodies of musketeers generally engaged in firefights at ranges of 100 yards. However, in the early period, it was not unusual to engage at longer ranges. 
+
+During the 18th century, it was not unusual to fire an initial volley at ranges of less than 50 yards. Firefights between opposing lines of infantry tended to last no more than 15 minutes. 
+
+At the end of this time one side or the other would give way due to morale loss. Wargame rules that use a first volley bonus cause a tendency amongst the players to withhold their fire until within the most effective range. This tends to simulate actual tactics of the period.
+
+[Clauswitz](http://old.scotwars.com/equip_smoothbore_musketry.htm) was a general in the Prussian army during the Napoleonic Wars. After those wars he wrote a famous treatise on warfare, "Clauswitz on War." 
+
+One of his observations was that a body of troops can engage an enemy of frontage up to 50% of its own. Both sides would suffer the same casualty rate. 
+
+His reasoning was that the smaller frontage unit would present less of a target area. The larger unit would present a greater target area, allowing more hits by the smaller unit. 
+
+His premise was that one should deploy less troops on the line and hold back the rest in reserve. 
+
+Most battalions engaged in firefight at a range of 100 yards. A battalion's front was about 200 yards. Based on these one can infer the approximate scatter angle for a smoothbore musket is about 22-1/2 degrees. Another corollary for wargame rules is that a unit firing at a larger target gets a "to hit" bonus that is roughly equal to 50% for a target(s) covered within its full arc of fire.
+
+Further Improvements
+
+After the Napoleonic Wars, the next major innovation for the smoothbore musket was the invention of the percussion cap. The percussion cap eliminated the use of the flint. This invention further reduced misfires due to the flint failing. It also improved reliability in high winds, because there was no need for a firing pan with loose powder. It also decreased the reload time. Percussion muskets were also known as caplocks.
+
+The caplock smoothbore musket was the ultimate weapon before the invention of the rifled musket. The invention of the greased patch and the rifling of the musket barrel in the 1850s ended the span of four centuries of the domination of the smoothbore musket in warfare.
+
+The smoothbore musket was a firearm that dominated the battlefield from the 16th until 19th centuries. Wargame rules writers should look carefully at historical data to account for certain factors that influenced tactics on the battlefield. There is certainly hard evidence to give British Napoleonic infantry bonuses for their fire discipline due to greater rate of fire and aimed shooting. There is also evidence both from observation and mathematical analysis to support a bonus for shooting at a larger frontage target. 
+
+Depending on the time scale of the ruleset, a bonus for the initial volley is appropriate. The first volley bonus tends to cause players to withhold the fire of their battalions until within effective range. However, the general effectiveness of musket fire is about 3 to 5 percent at ranges of 100 to 200 yards, which is far less than the theoretical maximum.
+
+### Conclusions
+1. 
+2.
