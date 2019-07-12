@@ -9,8 +9,13 @@ Graphically the look I'm going for is similar the maps used to describe battles 
 ## Design Goals
 
 ### Tactical Combat
+* Control your army on the battlefield
+* Detailed combat mechanics
+* [Maybe] Subordinate Generals (with personality)
+* Multiplayer - both Coop and Versus
 
 ### Dynamic Strategic Campaigns
+* Control a Nation during the 19th century, building armies and conquering your foes
 
 ### Historical Campaigns
 
