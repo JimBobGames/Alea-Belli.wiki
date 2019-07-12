@@ -10,7 +10,7 @@ Graphically the look I'm going for is similar the maps used to describe battles 
 
 ### Tactical Combat
 * Control your army on the battlefield
-* Detailed combat mechanics
+* Detailed combat mechanics - [Infantry Ranged Combat](Infantry Ranged Combat)
 * [Maybe] Subordinate Generals (with personality)
 * Multiplayer - both Coop and Versus
 
