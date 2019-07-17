@@ -16,3 +16,10 @@
 | 2 | Britain | Ferguson Rifle| Flintlock Muzzle Loading  | Rifled  | 1776  | ? | Only ~200 made|
 | 3 | Britain | [Baker Rifle](https://en.wikipedia.org/wiki/Baker_rifle)| Flintlock Muzzle Loading  | Rifled  | 1800| 1840s | Accurate up to 300 yards, also used by Santa Anna during the 1836 Texas-Mexican War. |
 | 4 | Britain | [Brunswick Rifle](https://en.wikipedia.org/wiki/Brunswick_rifle)| Percussion Cap Muzzle Loading  | Rifled  | 1836| 1885 | |
+| 5 | Britain | Pattern 1851 Enfield | Percussion Cap Muzzle Loading  | Rifled  | 1851| 1853 | Uses the [Minié ball](https://en.wikipedia.org/wiki/Mini%C3%A9_ball)|
+| 6 | Britain | [Pattern 1853 Enfield](https://en.wikipedia.org/wiki/Pattern_1853_Enfield) | Percussion Cap Muzzle Loading  | Rifled  | 1853| 1867 | Uses the [Minié ball](https://en.wikipedia.org/wiki/Mini%C3%A9_ball), cost $20 (1861) |
+
+
+
+
+Pattern 1851
