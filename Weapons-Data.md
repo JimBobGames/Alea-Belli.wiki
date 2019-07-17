@@ -15,3 +15,4 @@
 | 1 | Britain | Pattern 1776 Infantry Rifle| Flintlock Muzzle Loading  | Rifled  | 1776  | ? | Used in the American Revolution.|
 | 2 | Britain | Ferguson Rifle| Flintlock Muzzle Loading  | Rifled  | 1776  | ? | Only ~200 made|
 | 3 | Britain | [Baker Rifle](https://en.wikipedia.org/wiki/Baker_rifle)| Flintlock Muzzle Loading  | Rifled  | 1800| 1840s | Accurate up to 300 yards, also used by Santa Anna during the 1836 Texas-Mexican War. |
+| 4 | Britain | [Brunswick Rifle](https://en.wikipedia.org/wiki/Brunswick_rifle)| Percussion Cap Muzzle Loading  | Rifled  | 1836| 1885 | |
