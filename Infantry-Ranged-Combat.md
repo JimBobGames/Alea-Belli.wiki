@@ -139,8 +139,29 @@ The smoothbore musket was a firearm that dominated the battlefield from the 16th
 
 Depending on the time scale of the ruleset, a bonus for the initial volley is appropriate. The first volley bonus tends to cause players to withhold the fire of their battalions until within effective range. However, the general effectiveness of musket fire is about 3 to 5 percent at ranges of 100 to 200 yards, which is far less than the theoretical maximum.
 
-## Movement Rate
 
-### Conclusions
-1. 
-2.
+## Conclusions
+1. Rate of fire varies by the quality of troops, their condition (tired for example)
+2. Line infantry fire unaimed shots while light infantry fire aimed shots which are more accurate
+3. There is a high rate of misfires for flintlock muskets, even more so in rainy conditions - 15% or higher.
+4. The hit percentage varies by the target (Line, Skirmish, Column??, Cavalry and Artillery. Also by the number of targets
+5. Engagement distances are low 80 yards ?
+6. An aimed shot by a smoothbore musket against an infantry target at 100 yards will hit roughly 75%, whereas an unaimed shot is 40%. Thats under ideal conditions lets halt it for battlefield conditions.
+
+
+## Infantry Movement Rate
+
+(from the excellent blog [Rod's Wargaming](https://rodwargaming.wordpress.com/miltary-historical-research/military-historical-research/napoleonic-infantry-march-rates/)
+
+1. Ordinary Step (75 paces per minute).
+2. Quick Step (108 paces per minute). I'll perhaps use 105 for simplicity.
+3. Quickest Step (120 paces per minute). Used for wheeling.
+4. Double Time (150 paces per minute). Used for charging and skirmisher movement
+
+I'll assume that 1 pace is equivalent to 1 yard also for simplicity.
+
+This gives me some states to describe movement - Halted, Halting, OrdinaryStep, QuickStep, QuickestStep, DoubleTime.
+
+Halting I'm thinking is to give a point for a defender to fire while the attacker sorts himelf out.
+
+
