@@ -146,7 +146,7 @@ Depending on the time scale of the ruleset, a bonus for the initial volley is ap
 3. There is a high rate of misfires for flintlock muskets, even more so in rainy conditions - 15% or higher.
 4. The hit percentage varies by the target (Line, Skirmish, Column??, Cavalry and Artillery. Also by the number of targets
 5. Engagement distances are low 80 yards ?
-6. An aimed shot by a smoothbore musket against an infantry target at 100 yards will hit roughly 75%, whereas an unaimed shot is 40%. Thats under ideal conditions lets halt it for battlefield conditions.
+6. An aimed shot by a smoothbore musket against an infantry target at 100 yards will hit roughly 75%, whereas an unaimed shot is 40%. Thats under ideal conditions lets halve it for battlefield conditions.
 
 
 ## Infantry Movement Rate
