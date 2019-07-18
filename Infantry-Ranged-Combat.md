@@ -139,6 +139,8 @@ The smoothbore musket was a firearm that dominated the battlefield from the 16th
 
 Depending on the time scale of the ruleset, a bonus for the initial volley is appropriate. The first volley bonus tends to cause players to withhold the fire of their battalions until within effective range. However, the general effectiveness of musket fire is about 3 to 5 percent at ranges of 100 to 200 yards, which is far less than the theoretical maximum.
 
+## Movement Rate
+
 ### Conclusions
 1. 
 2.
